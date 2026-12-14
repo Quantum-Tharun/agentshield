@@ -1,0 +1,4 @@
+APP_NAME = "PayFlow Checkout"
+DEBUG_MODE = False
+MAX_RETRIES = 3
+TIMEOUT_SECONDS = 15
